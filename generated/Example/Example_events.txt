@@ -1,0 +1,1 @@
+at (time >= 10): A_Comp1 = 5
